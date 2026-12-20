@@ -29,7 +29,7 @@ def pending_(path):
     for i, r in enumerate(pending):  
         print("  " + str(i) + ". " + r)  
 
-def mine(path, miner):  
+def mine_menu(path, miner):  
     block = mine(path, miner)  
     h = block["header"]  
     print("Block number: " + str(h["number"]))  
@@ -86,7 +86,7 @@ def main():
         elif choice == "2":  
             pending_(path)  
         elif choice == "3":  
-            mine(path, miner)  
+            mine_menu(path, miner)  
         elif choice == "4":  
             verify(path)  
         elif choice == "5": 
